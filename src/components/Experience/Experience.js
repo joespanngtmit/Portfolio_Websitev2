@@ -19,7 +19,7 @@ const Experience = () => {
     },
     {
       company: "Microsoft.com",
-      position: "IT Consultant/ Technical Support",
+      position: "IT Consultant / Systems Support (Contract)",
       duration: "Oct 2021 - Jun 2022",
       description: [
         "Led the transition from G-Suite to Microsoft systems for 35 employees, ensuring a 100% migration success rate and reducing downtime to less than 2 hours during the process.",
@@ -31,7 +31,7 @@ const Experience = () => {
     },
     {
       company: "TakeLessons.com",
-      position: "Technical/Customer Support, IT Administration",
+      position: "IT Administrator / Technical Support",
       duration: "Aug 2012 - Oct 2021",
       description: [
         "Supported IT department in rolling out new technology and performing maintenance, reducing system downtime by 20% and increasing overall team efficiency by 25%. ",
