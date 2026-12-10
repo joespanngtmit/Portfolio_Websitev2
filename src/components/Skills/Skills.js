@@ -60,9 +60,9 @@ const Skills = () => {
     }
   };
 
-  const viewAllCertifications = () => {
-    navigate('/certifications');
-  };
+  // const viewAllCertifications = () => {
+  //   navigate('/certifications');
+  // };
 
   return (
     <div className="hierarchy" ref={skillsRef}>
