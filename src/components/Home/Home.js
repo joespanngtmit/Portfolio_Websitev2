@@ -112,7 +112,7 @@ function Home() {
           <FaGithub size={30} />
         </a>
         <a
-          href="https://www.linkedin.com/in/joseph-spann-12a684140/"
+          href="https://www.linkedin.com/in/joseph-p-spann/"
           target="_blank"
           rel="noopener noreferrer"
           className="social-icon linkedin"
