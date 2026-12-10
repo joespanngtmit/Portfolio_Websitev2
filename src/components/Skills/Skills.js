@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import "./Skills.css";
 import skillsData from "../Skills/Skills.json";
-import { useNavigate } from 'react-router-dom';
 import { skillIcons } from "./iconMap";
 const Skills = () => {
   const [expandedSkill, setExpandedSkill] = useState(null);
@@ -9,10 +8,9 @@ const Skills = () => {
   const skillsRef = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
   const [loading, setLoading] = useState(true); // Add loading state
-  const navigate = useNavigate();
+
 
   useEffect(() => {
-    console.log(skillsData)
     const handleScroll = () => {
       const skillsContainer = skillsRef.current;
       const skillsContainerTop = skillsContainer.getBoundingClientRect().top;
