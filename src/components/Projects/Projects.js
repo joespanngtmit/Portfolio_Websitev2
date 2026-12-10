@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from "react";
 import projects from "./projects.json";
 import "./ProjectsSection.css";
-import { BsGlobe, BsBoxes } from "react-icons/bs";
+import { BsGlobe, } from "react-icons/bs";
 import { FaCode, FaUserDoctor } from "react-icons/fa6";
 import { GiThink, GiOpenTreasureChest  } from "react-icons/gi";
 import { SiHiveBlockchain } from "react-icons/si";
-import { FaMoneyBill, FaFlagUsa, FaRibbon, FaCloudShowersHeavy  } from "react-icons/fa";
+import { FaMoneyBill, FaFlagUsa, FaCloudShowersHeavy  } from "react-icons/fa";
 import { GoArrowRight } from "react-icons/go";
 import { CgGames, CgPokemon  } from "react-icons/cg";
 import { MdQuiz, MdOutlinePassword  } from "react-icons/md";
